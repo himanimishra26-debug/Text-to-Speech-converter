@@ -1,0 +1,150 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI',sans-serif;
+}
+
+/* Root Container */
+#root {
+    min-height: 100vh;
+    width: 100vw;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Main Box */
+#mainbox {
+    background-color: #fff;
+    width: 100%;
+    max-width: 600px;
+    border-radius: 16px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Headings */
+#mainbox h1 {
+    font-size: 1.8rem;
+    font-weight: 600;
+    color: #4b0082;
+    margin-bottom: 8px;
+    font-family: 'Poppins', sans-serif;
+    letter-spacing: 1.1px;
+}
+.header h2 {
+    font-size: 1.25rem;
+    color: #555;
+    font-weight: 500;
+    font-family: 'Poppins', sans-serif;
+    margin-bottom: 20px;
+}
+
+/* Textarea */
+#textInput {
+    width: 100%;
+    height: 160px;
+    padding: 15px;
+    border: 2px solid #764ba2;
+    border-radius: 12px;
+    font-size: 1.2rem;
+    line-height: 1.4;
+    resize: none;
+    outline-offset: 2px;
+    transition: border-color 0.3s ease;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+#textInput:focus {
+    border-color: #667eea;
+}
+
+/* Options container */
+.options {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 25px;
+}
+
+/* Voice select dropdown */
+#voiceselect {
+    width: 65%;
+    padding: 10px 15px;
+    border-radius: 8px;
+    border: 2px solid #764ba2;
+    font-size: 1rem;
+    font-weight: 500;
+    cursor: pointer;
+    background-color: #f5f5f5;
+    transition: border-color 0.3s ease;
+}
+#voiceselect:hover, #voiceselect:focus {
+    border-color: #667eea;
+    background-color: #fff;
+}
+
+/* Play button */
+#playBtn {
+    flex-shrink: 0;
+    width: 30%;
+    background: #433250;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    padding: 13px 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    cursor: pointer;
+    box-shadow: 0 8px 15px rgba(75, 0, 130, 0.4);
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+#playBtn:hover {
+    background-color: #764ba2;
+    box-shadow: 0 10px 20px rgba(118, 75, 162, 0.6);
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    #mainbox {
+        padding: 30px 25px;
+    }
+    #textInput {
+        height: 140px;
+        font-size: 1.1rem;
+    }
+    #voiceselect {
+        width: 60%;
+        font-size: 0.95rem;
+        padding: 9px 12px;
+    }
+    #playBtn {
+        width: 35%;
+        font-size: 1.1rem;
+        padding: 12px 0;
+    }
+}
+@media (max-width: 400px) {
+    #mainbox {
+        width: 95%;
+        padding: 20px 20px;
+    }
+    #voiceselect {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+    .options {
+        flex-direction: column;
+        align-items: stretch;
+    }
+    #playBtn {
+        width: 100%;
+    }
+}
